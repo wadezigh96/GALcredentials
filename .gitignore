@@ -1,0 +1,8 @@
+# Dev-only gnokey keybase lives outside the repo (~/.config/gno-galdev).
+# Never commit keys, mnemonics or keybase files.
+*.key
+*.mnemonic
+*.pem
+.keybase/
+gnokey.keybase
+gnokey/
