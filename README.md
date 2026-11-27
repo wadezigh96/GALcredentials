@@ -140,17 +140,17 @@ month, reach 50 then 100 unique users, 500 then 1,500 transactions,
 grow a community of 200 then 500 followers, and publish at least two
 public updates per month.
 
-## Module path (dev placeholder)
+## Module path (testnet deployment)
 
 ```
-gno.land/r/g1y8yn30rwda35sfdl7wy7e4kp795xmvdgrpadlz/galcredentials/v0
+gno.land/r/g1c6cxrg6h5uzhza9pant7nmn8qak023f2wznqls/galcredentials/v0
 ```
 
-The address `g1y8yn30rwda35sfdl7wy7e4kp795xmvdgrpadlz` is a **local dev-only
-key** generated in the VM (`gnokey` keybase at `~/.config/gno-galdev`, never
-committed). It is a placeholder so the realm can be built and tested locally.
-**Replace it with the real deployer address before deploying to testnet
-(ticket 07).** The module path in `gnomod.toml` must change with it.
+The address `g1c6cxrg6h5uzhza9pant7nmn8qak023f2wznqls` is the deployer
+account for the Onyx testnet deployment (testnet only; the key is held in
+the deployer's `gnokey` keybase and its mnemonic is kept by the owner, never
+committed). Earlier development used a local dev-only placeholder address;
+that placeholder has been replaced and must not be used for deployment.
 
 ## Run locally
 
